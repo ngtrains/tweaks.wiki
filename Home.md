@@ -1,3 +1,3 @@
 # Android
-* [Debloat](wiki/android-debloat)
+* [Debloat](wiki/Android-debloat)
 # Debian
