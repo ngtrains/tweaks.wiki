@@ -1,2 +1,3 @@
-# Inspecting system logs
-`sudo dmesg --level=err,warn`
+# Inspecting logs
+`sudo dmesg -k -H -LAlways -lerr+`\
+`sudo journalctl | grep Error`
