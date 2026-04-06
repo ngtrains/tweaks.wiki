@@ -16,3 +16,6 @@
 `d /run/polkit-1 0755 polkitd polkitd -`\
 `d /run/polkit-1/rules.d 0755 polkitd polkitd -`\
 `EOF`
+
+# GRUB2
+`info grub -n 'Simple configuration'`
