@@ -1,3 +1,6 @@
 # Android
-* [Debloat](wiki/android-debloat)
+* [Debloat](wiki/Android-debloat)
 # Debian
+* [Administration](wiki/Debian-administration)
+# Git
+* [CLI](wiki/Git)
