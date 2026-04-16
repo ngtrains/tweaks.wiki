@@ -19,3 +19,6 @@
 
 # GRUB2
 `info grub -n 'Simple configuration'`
+
+# Music
+`yt-dlp -x --audio-format mp3 "https://youtube.com/playlist?list=PLgXVq1R1U2guejFGIE5k-RU0IW8-BX4Tl&si=iS6j5JBXmvlv8iuQ"`
